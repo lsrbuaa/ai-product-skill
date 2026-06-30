@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 产品文档 Skill 共建总排期</title>
+  <style>
+    :root{
+      --ink:#17201a;
+      --muted:#5a655f;
+      --line:#d9ded8;
+      --bg:#f7f8f4;
+      --panel:#fff;
+      --green:#167a5b;
+      --blue:#315f9b;
+      --gold:#a66a16;
+      --red:#9b3d35;
+      --purple:#6b4ba3;
+      --soft-green:#e6f2ec;
+      --soft-blue:#e8eef7;
+      --soft-gold:#f6eddd;
+      --soft-red:#f5e7e4;
+      --soft-purple:#eee8f7;
+      --soft-gray:#eef1eb;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);line-height:1.62}
+    main{max-width:1360px;margin:0 auto;padding:36px 24px 72px}
+    header{padding:48px 0 34px;border-bottom:1px solid var(--line)}
+    .eyebrow{color:var(--green);font-weight:800;margin-bottom:12px}
+    h1{margin:0;font-size:clamp(38px,5vw,64px);line-height:1.08;letter-spacing:0;max-width:980px}
+    .summary{max-width:960px;margin:22px 0 0;color:var(--muted);font-size:20px}
+    section{padding:38px 0;border-bottom:1px solid var(--line)}
+    h2{margin:0 0 16px;font-size:clamp(26px,3vw,38px);line-height:1.2;letter-spacing:0}
+    p{margin:0 0 12px}
+    a{color:var(--blue);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:28px}
+    .meta div,.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px}
+    .meta strong{display:block;font-size:13px;color:var(--muted);margin-bottom:5px}
+    .meta span{font-weight:800}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+    .card h3{margin:0 0 8px;font-size:19px;letter-spacing:0}
+    .card p,.card li{color:var(--muted)}
+    .tag{display:inline-block;margin-bottom:10px;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:800}
+    .green{background:var(--soft-green);color:var(--green)}
+    .blue{background:var(--soft-blue);color:var(--blue)}
+    .gold{background:var(--soft-gold);color:var(--gold)}
+    .red{background:var(--soft-red);color:var(--red)}
+    .purple{background:var(--soft-purple);color:var(--purple)}
+    .gantt-wrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+    .gantt{min-width:1080px}
+    .gantt-row{display:grid;grid-template-columns:190px repeat(9,1fr);border-bottom:1px solid var(--line);min-height:58px;align-items:center}
+    .gantt-row:last-child{border-bottom:0}
+    .gantt-head{background:var(--soft-gray);font-weight:800;color:var(--ink);min-height:46px}
+    .label{padding:12px 14px;border-right:1px solid var(--line);font-weight:800}
+    .week{padding:10px 8px;border-right:1px solid var(--line);font-size:13px;color:var(--muted);text-align:center}
+    .week:last-child{border-right:0}
+    .track{grid-column:2 / -1;display:grid;grid-template-columns:repeat(9,1fr);gap:6px;padding:9px 8px}
+    .bar{min-height:34px;border-radius:7px;padding:7px 10px;font-size:13px;font-weight:800;display:flex;align-items:center;color:#fff;white-space:nowrap}
+    .ux{background:var(--green)}
+    .brd{background:var(--blue)}
+    .mrd{background:var(--gold)}
+    .prd{background:var(--red)}
+    .growth{background:var(--purple)}
+    .joint{background:var(--ink)}
+    .note{margin-top:14px;color:var(--muted);font-size:14px}
+    table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+    th,td{text-align:left;border-bottom:1px solid var(--line);padding:13px 14px;vertical-align:top}
+    th{background:var(--soft-gray);font-size:14px}
+    td{color:var(--muted)}
+    tr:last-child td{border-bottom:0}
+    ul{margin:8px 0 0;padding-left:18px}
+    li{margin:5px 0}
+    footer{padding-top:28px;color:var(--muted)}
+    @media(max-width:900px){main{padding:24px 16px 48px}.meta,.grid{grid-template-columns:1fr}.summary{font-size:18px}}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">AI 创新产品团队</div>
+      <h1>AI 产品文档 Skill 共建总排期</h1>
+      <p class="summary">本排期汇总 BRD、MRD、用研、AI PRD 与 AI 产品增长传播五条 Skill 共建任务。BRD/MRD 采用轻量共创、快速试跑；增长传播采用 6 周共建；用研与 AI PRD 采用 2 个月共建，最终打通 BRD → MRD → 用研 → PRD → 增长传播的产品工作链路。</p>
+      <div class="meta">
+        <div><strong>项目总名</strong><span>AI 产品文档 Skill 共建项目</span></div>
+        <div><strong>BRD/MRD 完成</strong><span>2026 年 6 月 10 日前</span></div>
+        <div><strong>增长传播完成</strong><span>2026 年 6 月 17 日前</span></div>
+        <div><strong>用研/PRD 完成</strong><span>2026 年 7 月 6 日前</span></div>
+        <div><strong>协作方式</strong><span>共创评审 + 异步反馈</span></div>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. 总体节奏</h2>
+      <div class="grid">
+        <div class="card">
+          <span class="tag blue">BRD</span>
+          <h3>4 周可用版 + 1 周验收</h3>
+          <p>重点沉淀业务立项判断、商业价值、资源约束、风险假设和评审规则。</p>
+        </div>
+        <div class="card">
+          <span class="tag gold">MRD</span>
+          <h3>与 BRD 统一推进</h3>
+          <p>重点沉淀市场需求判断、目标用户、场景痛点、竞品替代方案和需求优先级。</p>
+        </div>
+        <div class="card">
+          <span class="tag green">用研</span>
+          <h3>2 个月完整共建</h3>
+          <p>覆盖 VOC、竞品情报、研究立项、方案设计、执行管理、洞察交付和知识沉淀。</p>
+        </div>
+        <div class="card">
+          <span class="tag red">AI PRD</span>
+          <h3>2 个月探索共建</h3>
+          <p>标准范式仍在变化，重点吸收外部实践、开源方案和公司案例，沉淀 AI PRD 工作流。</p>
+        </div>
+        <div class="card">
+          <span class="tag purple">增长传播</span>
+          <h3>6 周内容试跑共建</h3>
+          <p>覆盖卖点提炼、平台策略、内容脚本、Demo 展示、数据复盘、评论 VOC 和合规检查。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. 甘特图</h2>
+      <div class="gantt-wrap">
+        <div class="gantt">
+          <div class="gantt-row gantt-head">
+            <div class="label">任务</div>
+            <div class="week">5/6-5/12</div>
+            <div class="week">5/13-5/19</div>
+            <div class="week">5/20-5/26</div>
+            <div class="week">5/27-6/2</div>
+            <div class="week">6/3-6/9</div>
+            <div class="week">6/10-6/16</div>
+            <div class="week">6/17-6/23</div>
+            <div class="week">6/24-6/30</div>
+            <div class="week">7/1-7/6</div>
+          </div>
+
+          <div class="gantt-row">
+            <div class="label">BRD</div>
+            <div class="track">
+              <div class="bar brd" style="grid-column:1 / 2">对齐与样例</div>
+              <div class="bar brd" style="grid-column:2 / 3">Skill 初版</div>
+              <div class="bar brd" style="grid-column:3 / 4">案例试跑</div>
+              <div class="bar brd" style="grid-column:4 / 5">Agent 增强</div>
+              <div class="bar joint" style="grid-column:5 / 6">验收沉淀</div>
+            </div>
+          </div>
+
+          <div class="gantt-row">
+            <div class="label">MRD</div>
+            <div class="track">
+              <div class="bar mrd" style="grid-column:1 / 2">边界确认</div>
+              <div class="bar mrd" style="grid-column:2 / 3">Skill 初版</div>
+              <div class="bar mrd" style="grid-column:3 / 4">案例试跑</div>
+              <div class="bar mrd" style="grid-column:4 / 5">Agent 增强</div>
+              <div class="bar joint" style="grid-column:5 / 6">验收沉淀</div>
+            </div>
+          </div>
+
+          <div class="gantt-row">
+            <div class="label">用研</div>
+            <div class="track">
+              <div class="bar ux" style="grid-column:1 / 2">流程确认</div>
+              <div class="bar ux" style="grid-column:2 / 3">VOC/竞品</div>
+              <div class="bar ux" style="grid-column:3 / 4">需求立项</div>
+              <div class="bar ux" style="grid-column:4 / 5">方案设计</div>
+              <div class="bar ux" style="grid-column:5 / 6">执行管理</div>
+              <div class="bar ux" style="grid-column:6 / 7">洞察交付</div>
+              <div class="bar ux" style="grid-column:7 / 8">业务转化</div>
+              <div class="bar joint" style="grid-column:8 / 10">试跑验收</div>
+            </div>
+          </div>
+
+          <div class="gantt-row">
+            <div class="label">AI PRD</div>
+            <div class="track">
+              <div class="bar prd" style="grid-column:1 / 2">外部调研</div>
+              <div class="bar prd" style="grid-column:2 / 3">模板初版</div>
+              <div class="bar prd" style="grid-column:3 / 4">场景/理想态</div>
+              <div class="bar prd" style="grid-column:4 / 5">链路/评测</div>
+              <div class="bar prd" style="grid-column:5 / 6">兜底/上线</div>
+              <div class="bar prd" style="grid-column:6 / 7">新产品试跑</div>
+              <div class="bar prd" style="grid-column:7 / 8">迭代试跑</div>
+              <div class="bar joint" style="grid-column:8 / 10">评审验收</div>
+            </div>
+          </div>
+
+          <div class="gantt-row">
+            <div class="label">增长传播</div>
+            <div class="track">
+              <div class="bar growth" style="grid-column:1 / 2">输入/调研</div>
+              <div class="bar growth" style="grid-column:2 / 3">卖点/策略</div>
+              <div class="bar growth" style="grid-column:3 / 4">脚本模板</div>
+              <div class="bar growth" style="grid-column:4 / 5">素材/合规</div>
+              <div class="bar growth" style="grid-column:5 / 6">内容试跑</div>
+              <div class="bar joint" style="grid-column:6 / 7">验收推广</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="note">说明：BRD/MRD 先完成可推广版本，后续可作为用研和 PRD 的上游输入；增长传播线按 6 周推进，重点沉淀内容生产和反馈回流 Skill，不强制覆盖完整投放周期；用研和 AI PRD 保留 2 个月周期，用于覆盖专业方法、评测体系和知识沉淀。</p>
+    </section>
+
+    <section>
+      <h2>3. 协作频率</h2>
+      <table>
+        <thead><tr><th>任务线</th><th>固定会议</th><th>异步协作</th><th>协作重点</th></tr></thead>
+        <tbody>
+          <tr><td>BRD/MRD</td><td>每周 1 次共创评审会，60-90 分钟</td><td>每周 1-2 次线上反馈</td><td>提供样例、判断标准和点评；AI 团队吸收材料并每周迭代 Skill</td></tr>
+          <tr><td>用研</td><td>每周 2 次固定同步，建议一次共创、一次试跑评审</td><td>其余时间线上补材料、批注和确认</td><td>覆盖用研全流程，重点验证专业规则、样例质量和可推广性</td></tr>
+          <tr><td>AI PRD</td><td>每周 1 次共创评审会，60-90 分钟</td><td>每周 1-2 次线上反馈</td><td>吸收外部资料、开源方案和内部案例，重点验证 AI 场景判断、评测体系和稳定体验</td></tr>
+          <tr><td>增长传播</td><td>每周 1 次共创评审会，60 分钟</td><td>每周 1-2 次线上反馈</td><td>验证卖点、平台策略、脚本模板、评论 VOC 回流和宣传合规</td></tr>
+          <tr><td>五线联动</td><td>关键节点联合评审</td><td>沉淀统一知识库和示例库</td><td>打通 BRD → MRD → 用研 → PRD → 增长传播的输入输出关系</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>4. 里程碑</h2>
+      <table>
+        <thead><tr><th>时间</th><th>里程碑</th><th>验收关注</th></tr></thead>
+        <tbody>
+          <tr><td>2026/5/13</td><td>BRD/MRD 流程与样例完成首轮对齐</td><td>边界清楚、输入输出清楚、样例可用于试跑</td></tr>
+          <tr><td>2026/5/20</td><td>BRD/MRD Skill 初版完成</td><td>有结构、有模板、有检查清单、有示例 Prompt</td></tr>
+          <tr><td>2026/6/10</td><td>AI PRD 核心 Skill 初版完成</td><td>覆盖场景判断、理想态、链路设计、评测体系、稳定体验和上线策略</td></tr>
+          <tr><td>2026/6/10</td><td>BRD/MRD 可推广版本完成</td><td>真实案例试跑通过，共建团队认可，具备使用说明</td></tr>
+          <tr><td>2026/6/17</td><td>增长传播 Skill 可推广版本完成</td><td>完成至少 1 轮内容试跑和评论 VOC 回流，具备内容模板、复盘表和合规检查清单</td></tr>
+          <tr><td>2026/7/6</td><td>用研 Skill 可推广版本完成</td><td>主环节和子环节完整，支持新产品研发与产品迭代，完成试点验收</td></tr>
+          <tr><td>2026/7/6</td><td>AI PRD Skill 可推广版本完成</td><td>完成新产品研发和产品迭代两个案例试跑，具备 PRD 模板、评测标准和使用说明</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>5. AI 产品文档 Skill 共建交付包目录</h2>
+      <div class="grid">
+        <div class="card">
+          <span class="tag green">用研</span>
+          <h3>用研 Skill 共建方案</h3>
+          <ul>
+            <li><a href="user-research-skill-workflow/ai-ux-research-skill-project-plan-external.md">完整规划文档</a></li>
+            <li><a href="user-research-skill-workflow/ai-ux-research-skill-meeting-external.html">共创评审会 HTML</a></li>
+            <li><a href="user-research-skill-workflow/ai-ux-research-skill-proposal-external.html">对外方案 HTML</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag blue">BRD</span>
+          <h3>BRD Skill 共建方案</h3>
+          <ul>
+            <li><a href="brd-skill-workflow/brd-skill-project-plan.md">完整规划文档</a></li>
+            <li><a href="brd-skill-workflow/brd-skill-meeting.html">共创评审会 HTML</a></li>
+            <li><a href="brd-skill-workflow/brd-skill-proposal.html">对外方案 HTML</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag gold">MRD</span>
+          <h3>MRD Skill 共建方案</h3>
+          <ul>
+            <li><a href="mrd-skill-workflow/mrd-skill-project-plan.md">完整规划文档</a></li>
+            <li><a href="mrd-skill-workflow/mrd-skill-meeting.html">共创评审会 HTML</a></li>
+            <li><a href="mrd-skill-workflow/mrd-skill-proposal.html">对外方案 HTML</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag red">AI PRD</span>
+          <h3>AI PRD Skill 共建方案</h3>
+          <ul>
+            <li><a href="prd-skill-workflow/prd-skill-project-plan.md">完整规划文档</a></li>
+            <li><a href="prd-skill-workflow/prd-skill-meeting.html">共创评审会 HTML</a></li>
+            <li><a href="prd-skill-workflow/prd-skill-proposal.html">对外方案 HTML</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag purple">增长传播</span>
+          <h3>AI 产品增长传播 Skill 共建方案</h3>
+          <ul>
+            <li><a href="growth-communication-skill-workflow/growth-communication-skill-project-plan.md">完整规划文档</a></li>
+            <li><a href="growth-communication-skill-workflow/growth-communication-skill-meeting.html">共创评审会 HTML</a></li>
+            <li><a href="growth-communication-skill-workflow/growth-communication-skill-proposal.html">对外方案 HTML</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>AI 产品文档 Skill 共建总排期｜AI 创新产品团队｜2026 年 5 月 7 日</footer>
+  </main>
+</body>
+</html>

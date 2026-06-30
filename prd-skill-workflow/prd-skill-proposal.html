@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI PRD Skill 共建方案｜正式方案</title>
+  <style>
+    :root{--ink:#1a211d;--muted:#5b655f;--line:#dce1dc;--bg:#f8f8f3;--panel:#fff;--green:#14755a;--blue:#2f5f9c;--gold:#9b671b;--red:#9b3d35;--soft-green:#e5f2ec;--soft-blue:#e7eef8;--soft-gold:#f5eddf;--soft-red:#f5e7e4;--soft-gray:#eef1ed}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}.layout{display:grid;grid-template-columns:270px minmax(0,1fr);max-width:1480px;margin:0 auto}aside{position:sticky;top:0;height:100vh;padding:28px 22px;border-right:1px solid var(--line);background:rgba(248,248,243,.94);overflow-y:auto}.brand{font-weight:800;font-size:18px;line-height:1.25;margin-bottom:8px}.date{color:var(--muted);font-size:13px;margin-bottom:28px}nav a{display:block;color:var(--muted);text-decoration:none;padding:7px 0;font-size:14px;border-bottom:1px solid transparent}nav a:hover{color:var(--red);border-bottom-color:var(--line)}main{padding:0 36px 72px}.hero{padding:58px 0 44px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--red);font-weight:800;margin-bottom:14px}h1{margin:0;font-size:clamp(42px,6vw,76px);line-height:1.08;letter-spacing:0;max-width:980px}.summary{max-width:940px;margin:24px 0 0;color:var(--muted);font-size:20px}.meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:30px}.meta div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px;min-height:82px}.meta strong{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}.meta span{font-weight:800}section{padding:44px 0;border-bottom:1px solid var(--line)}h2{margin:0 0 14px;font-size:clamp(28px,4vw,42px);line-height:1.2;letter-spacing:0}p{margin:0 0 14px}.lead{max-width:940px;color:var(--muted);font-size:18px;margin-bottom:22px}.callout{background:var(--panel);border-left:5px solid var(--red);border-radius:0 8px 8px 0;padding:18px 20px;margin:22px 0;font-size:19px;font-weight:800}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px}.card p,.card li{color:var(--muted)}.tag{display:inline-block;margin-bottom:12px;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:800}.green{background:var(--soft-green);color:var(--green)}.blue{background:var(--soft-blue);color:var(--blue)}.gold{background:var(--soft-gold);color:var(--gold)}.red{background:var(--soft-red);color:var(--red)}.chain{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:20px 0}.step{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px;min-height:126px}.step .num{width:28px;height:28px;border-radius:50%;display:inline-grid;place-items:center;background:var(--ink);color:#fff;font-size:13px;font-weight:800;margin-bottom:12px}.step strong{display:block;line-height:1.3;margin-bottom:8px}.step span{color:var(--muted);font-size:14px}table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:16px 0 26px}th,td{text-align:left;border-bottom:1px solid var(--line);padding:13px 14px;vertical-align:top}th{background:var(--soft-gray);color:var(--ink);font-size:14px}td{color:var(--muted);font-size:15px}tr:last-child td{border-bottom:0}ul{margin:10px 0 0;padding-left:18px}li{margin:5px 0}.footer{padding:34px 0 0;color:var(--muted)}@media(max-width:1180px){.layout{grid-template-columns:1fr}aside{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}nav{display:flex;flex-wrap:wrap;gap:10px 18px}nav a{padding:0}.meta,.grid,.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.chain{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){main{padding:0 16px 48px}aside{padding:20px 16px}.hero{padding-top:36px}.meta,.grid,.grid.two,.chain{grid-template-columns:1fr}table{display:block;overflow-x:auto;white-space:nowrap}}
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <aside>
+      <div class="brand">AI PRD Skill 共建方案</div>
+      <div class="date">2026.05 修订版</div>
+      <nav>
+        <a href="#background">项目背景</a>
+        <a href="#chain">产品链路</a>
+        <a href="#workflow">PRD 工作流</a>
+        <a href="#difference">场景差异</a>
+        <a href="#agent">Agent 方向</a>
+        <a href="#collaboration">协作团队</a>
+        <a href="#schedule">项目排期</a>
+        <a href="#acceptance">验收标准</a>
+      </nav>
+    </aside>
+    <main>
+      <header class="hero">
+        <div class="eyebrow">AI 创新产品团队</div>
+        <h1>AI PRD Skill 共建方案</h1>
+        <p class="summary">将 AI 产品经理的场景判断、理想态定义、模型/数据/工具链路、评测验收、安全兜底、上线监控和业务结果闭环沉淀为可复用的 Skill。</p>
+        <div class="meta">
+          <div><strong>发起团队</strong><span>AI 创新产品团队</span></div>
+          <div><strong>协作对象</strong><span>产品/设计/研发/算法/硬件/测试/运营</span></div>
+          <div><strong>覆盖场景</strong><span>新产品研发 / 产品迭代</span></div>
+          <div><strong>目标</strong><span>AI 产品可落地、可评测、可迭代</span></div>
+        </div>
+      </header>
+
+      <section id="background">
+        <h2>1. 项目背景</h2>
+        <p class="lead">AI PRD 不是传统功能说明文档，而是把 AI 能力转化为真实产品体验和业务结果的执行文档。</p>
+        <div class="callout">AI PRD Skill 不只是辅助写 PRD，而是帮助产品经理判断场景、定义好坏、建立评测、设计兜底，并对上线后的业务结果负责。</div>
+        <div class="grid two">
+          <div class="card"><span class="tag red">建设难点</span><p>AI PRD 的成熟范式弱于传统产品文档，需要结合外部公开实践、开源工具和公司内部案例共同沉淀。</p></div>
+          <div class="card"><span class="tag blue">建设方式</span><p>以公司真实 AI 产品案例为主线，吸收模型评测、RAG、Agent、Prompt、安全兜底和上线监控等实践。</p></div>
+        </div>
+      </section>
+
+      <section id="chain">
+        <h2>2. PRD 在产品链路中的位置</h2>
+        <div class="chain">
+          <div class="step"><div class="num">1</div><strong>BRD 业务立项判断</strong><span>判断业务上是否值得做</span></div>
+          <div class="step"><div class="num">2</div><strong>MRD 市场需求定义</strong><span>判断市场和用户需求是否成立</span></div>
+          <div class="step"><div class="num">3</div><strong>用研验证</strong><span>验证假设并形成用户证据</span></div>
+          <div class="step"><div class="num">4</div><strong>AI PRD 产品定义</strong><span>定义 AI 能力、评测、兜底、交付和上线闭环</span></div>
+        </div>
+      </section>
+
+      <section id="workflow">
+        <h2>3. AI PRD 工作流与 Skill Map</h2>
+        <p class="lead">AI PRD 的核心逻辑是：先判断场景是否值得 AI 化，再定义理想态和产品链路，随后设计模型/数据/工具链路、评测体系、稳定体验和上线闭环。</p>
+        <table>
+          <thead><tr><th>主环节</th><th>子环节</th><th>可建设 Skill</th><th>主要输出</th></tr></thead>
+          <tbody>
+            <tr><td>需求承接与 AI 场景判断</td><td>需求来源与业务目标承接；用户任务与核心场景定义；AI 适用性与场景价值判断；优先级与版本立项</td><td>PRD 输入承接 Skill、用户任务定义 Skill、AI 场景判断 Skill</td><td>需求背景卡、AI 场景判断、版本建议</td></tr>
+            <tr><td>理想态与产品目标定义</td><td>人机协作边界；用户体验理想态；AI 输出理想态；成功指标与质量目标；版本范围与不做事项</td><td>人机边界定义 Skill、AI 输出标准 Skill、AI 产品目标 Skill</td><td>理想态、成功指标、质量目标、版本边界</td></tr>
+            <tr><td>AI 产品方案与任务链路</td><td>用户路径与 AI 介入点；任务拆解与工作流编排；多轮交互与结构化输入输出；软硬件协同与方案取舍</td><td>AI 介入点设计 Skill、AI 工作流设计 Skill、软硬件 AI 方案 Skill</td><td>用户路径、任务链路、AI 工作流、端云协同方案</td></tr>
+            <tr><td>模型、数据与工具链路设计</td><td>模型/算法能力选择；Prompt 与输出格式设计；RAG/知识库与数据依赖；工具调用与 Agent 步骤；软硬件数据链路</td><td>模型能力选择 Skill、Prompt 设计 Skill、知识链路设计 Skill、Agent 链路设计 Skill</td><td>模型方案、Prompt 草案、知识库范围、工具调用链路</td></tr>
+            <tr><td>AI 评测体系与验收门槛</td><td>评测目标与评测集设计；bad case 分类与归因；自动/人工评测标准；线上/离线评测与版本对比；上线验收门槛</td><td>AI 评测集生成 Skill、bad case 归因 Skill、AI 验收门槛 Skill</td><td>评测集、评分标准、bad case 分类、上线门槛</td></tr>
+            <tr><td>产品规则、异常与稳定体验</td><td>功能/权限/状态规则；异常流程与 AI 失败兜底；人工接管与运营承接；安全合规与风险分级；成本、性能与审计追踪</td><td>产品规则生成 Skill、AI 兜底方案 Skill、AI 安全检查 Skill</td><td>产品规则、异常流程、兜底方案、安全检查清单</td></tr>
+            <tr><td>交付协同与上线策略</td><td>产品/设计/研发/算法/硬件评审；测试与验收标准；灰度、A/B 与上线开关；回滚方案与发布清单</td><td>PRD 评审 Skill、测试输入生成 Skill、上线策略 Skill</td><td>评审问题、测试点、灰度策略、发布清单</td></tr>
+            <tr><td>上线监控、复盘与迭代闭环</td><td>业务指标与 AI 质量监控；用户反馈与 bad case 回流；问题归因与迭代决策；模型/Prompt/知识库更新；复盘与知识沉淀</td><td>AI 监控看板 Skill、bad case 回流 Skill、PRD 复盘 Skill</td><td>监控看板、bad case 库、复盘报告、迭代建议</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="difference">
+        <h2>4. 新产品研发与产品迭代关注差异</h2>
+        <table>
+          <thead><tr><th>PRD 模块</th><th>新产品研发关注</th><th>产品迭代关注</th></tr></thead>
+          <tbody>
+            <tr><td>AI 场景判断</td><td>找首个高价值 AI 场景，判断是否值得从 0 到 1 做</td><td>从 VOC、数据、bad case、竞品和用研中识别存量问题</td></tr>
+            <tr><td>理想态与目标</td><td>定义 MVP、首版体验、最低可接受质量</td><td>定义改版目标、旧体验问题、效果提升目标</td></tr>
+            <tr><td>模型、数据与工具链路</td><td>优先选择可快速验证的模型、RAG、Agent 或规则组合</td><td>基于已有日志、知识库、bad case 和反馈优化链路</td></tr>
+            <tr><td>评测与稳定体验</td><td>建立首批评测集、上线质量门槛、安全边界和兜底机制</td><td>用线上 bad case、历史数据、A/B 和回滚机制评估是否真的提升</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="agent">
+        <h2>5. PRD Agent 方向</h2>
+        <table>
+          <thead><tr><th>Agent</th><th>适用场景</th><th>主要能力</th></tr></thead>
+          <tbody>
+            <tr><td>AI PRD 生成 Agent</td><td>需要快速形成 PRD 初稿</td><td>汇总 BRD、MRD、用研、VOC、竞品和数据，生成结构化 PRD</td></tr>
+            <tr><td>AI 场景判断 Agent</td><td>判断是否适合用 AI 做</td><td>分析任务、价值、替代方案、成本和风险</td></tr>
+            <tr><td>理想态与评测集 Agent</td><td>定义 AI 好坏标准</td><td>生成理想输出、反例、bad case、评测集和评分标准</td></tr>
+            <tr><td>Prompt/RAG/Agent 链路 Agent</td><td>设计 AI 能力链路</td><td>生成 Prompt、知识库范围、工具调用和 Agent 步骤草案</td></tr>
+            <tr><td>AI 安全兜底检查 Agent</td><td>进入评审前</td><td>检查安全、权限、异常、人工接管、降级和审计是否完整</td></tr>
+            <tr><td>PRD 转研发/测试输入 Agent</td><td>交付研发和测试</td><td>生成研发任务、测试点、评测清单和验收标准</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="collaboration">
+        <h2>6. 协作团队与输入材料</h2>
+        <div class="grid two">
+          <div class="card"><span class="tag red">协作角色</span><p>AI 产品经理、产品负责人、设计、研发、算法、硬件、测试、数据、运营、客服，安全/合规/隐私相关同学视情况参与。</p></div>
+          <div class="card"><span class="tag blue">建议材料</span><p>历史 PRD、AI 试点案例、技术方案、评测集、bad case、用户反馈、日志样例、测试用例、上线复盘、外部开源工具和行业实践。</p></div>
+        </div>
+      </section>
+
+      <section id="schedule">
+        <h2>7. 推进方式与排期</h2>
+        <p class="lead">PRD 建议按 2 个月推进。原因不是 PRD 流程比用研更长，而是 AI PRD 的标准化程度相对更弱，需要同时完成外部调研、开源方案吸收、公司内部共创和真实案例试跑。</p>
+        <div class="grid two">
+          <div class="card"><span class="tag red">协作节奏</span><p>每周 1 次共创评审会，建议 60-90 分钟；每周 1-2 次线上异步反馈；关键节点增加新产品和产品迭代案例试跑。</p></div>
+          <div class="card"><span class="tag blue">项目周期</span><p>从 2026 年 5 月 7 日启动，2026 年 7 月 6 日前完成可推广版本。</p></div>
+        </div>
+        <table>
+          <thead><tr><th>周期</th><th>时间</th><th>工作重点</th><th>主要输出</th></tr></thead>
+          <tbody>
+            <tr><td>第 1 周</td><td>5/7-5/13</td><td>外部调研、内部样例收集、边界确认</td><td>参考资料清单、样例清单、PRD 范围确认</td></tr>
+            <tr><td>第 2 周</td><td>5/14-5/20</td><td>AI PRD 工作流与模板初版</td><td>主流程、子环节、PRD 模板、检查清单初稿</td></tr>
+            <tr><td>第 3 周</td><td>5/21-5/27</td><td>场景判断、理想态、任务链路 Skill 初版</td><td>场景判断 Skill、理想态 Skill、任务链路 Skill</td></tr>
+            <tr><td>第 4 周</td><td>5/28-6/3</td><td>模型/数据/工具链路与评测体系 Skill 初版</td><td>Prompt/RAG/Agent 链路 Skill、评测集 Skill</td></tr>
+            <tr><td>第 5 周</td><td>6/4-6/10</td><td>稳定体验、异常兜底、交付上线 Skill 初版</td><td>安全兜底 Skill、上线检查 Skill、测试输入 Skill</td></tr>
+            <tr><td>第 6 周</td><td>6/11-6/17</td><td>新产品研发案例试跑与修订</td><td>新产品案例 PRD、问题清单、修订版</td></tr>
+            <tr><td>第 7 周</td><td>6/18-6/24</td><td>产品迭代案例试跑与 Agent 增强</td><td>迭代案例 PRD、Agent 方向、评审检查版</td></tr>
+            <tr><td>第 8 周</td><td>6/25-7/1</td><td>综合评审、知识库沉淀、推广材料整理</td><td>可推广候选版、知识库条目、使用说明</td></tr>
+            <tr><td>收口周</td><td>7/2-7/6</td><td>最终验收与推广版本确认</td><td>可推广版本、验收记录、后续迭代建议</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="acceptance">
+        <h2>8. 验收标准</h2>
+        <table>
+          <thead><tr><th>维度</th><th>核心问题</th><th>定量/定性指标建议</th></tr></thead>
+          <tbody>
+            <tr><td>完整性</td><td>是否覆盖 AI PRD 关键模块</td><td>关键字段完整率 ≥ 90%</td></tr>
+            <tr><td>AI 产品专业性</td><td>是否体现场景判断、理想态、模型链路、评测和兜底</td><td>共建团队评分平均 ≥ 4/5</td></tr>
+            <tr><td>可交付性</td><td>是否能支撑设计、研发、算法、硬件、测试执行</td><td>试点团队认可率 ≥ 80%</td></tr>
+            <tr><td>评测可用性</td><td>是否能生成可执行评测集、指标和验收门槛</td><td>试点 case 评测项覆盖率 ≥ 80%</td></tr>
+            <tr><td>稳定体验</td><td>是否覆盖异常、兜底、安全、成本、性能和监控</td><td>高风险漏项为 0</td></tr>
+            <tr><td>迭代闭环</td><td>是否支持 bad case 回流、复盘和版本更新</td><td>至少完成 2 个真实案例闭环试跑</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <footer class="footer">AI PRD Skill 共建方案｜AI 创新产品团队｜2026 年 5 月 7 日</footer>
+    </main>
+  </div>
+</body>
+</html>

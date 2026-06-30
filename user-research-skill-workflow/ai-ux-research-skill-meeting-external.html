@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用研 Skill 共建方案｜会议展示</title>
+  <style>
+    :root {
+      --ink: #17201a;
+      --muted: #5c665f;
+      --line: #d9ded8;
+      --bg: #f7f8f4;
+      --panel: #ffffff;
+      --green: #167a5b;
+      --blue: #315f9b;
+      --gold: #a66a16;
+      --red: #ad3f35;
+      --soft-green: #e6f2ec;
+      --soft-blue: #e8eef7;
+      --soft-gold: #f6eddd;
+      --soft-red: #f7e8e5;
+      --soft-gray: #eef1ed;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    .deck { max-width: 1180px; margin: 0 auto; padding: 28px 22px 56px; }
+    .hero {
+      min-height: 92vh;
+      display: grid;
+      align-content: center;
+      border-bottom: 1px solid var(--line);
+      padding: 44px 0 64px;
+    }
+    .eyebrow { color: var(--green); font-weight: 700; margin-bottom: 18px; }
+    h1 { margin: 0; font-size: clamp(42px, 7vw, 82px); line-height: 1.06; letter-spacing: 0; max-width: 960px; }
+    .hero p { margin: 26px 0 0; max-width: 840px; font-size: 22px; color: var(--muted); }
+    .meta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+    .pill { border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 8px 14px; font-size: 14px; color: var(--muted); }
+    section { padding: 54px 0; border-bottom: 1px solid var(--line); }
+    h2 { margin: 0 0 18px; font-size: clamp(28px, 4vw, 44px); line-height: 1.15; letter-spacing: 0; }
+    .lead { margin: 0 0 26px; max-width: 880px; color: var(--muted); font-size: 19px; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 22px; min-height: 150px; }
+    .card h3 { margin: 0 0 10px; font-size: 20px; letter-spacing: 0; }
+    .card p { margin: 0; color: var(--muted); }
+    .tag { display: inline-block; margin-bottom: 14px; padding: 4px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+    .green { background: var(--soft-green); color: var(--green); }
+    .blue { background: var(--soft-blue); color: var(--blue); }
+    .gold { background: var(--soft-gold); color: var(--gold); }
+    .red { background: var(--soft-red); color: var(--red); }
+    .lane { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 14px; align-items: stretch; margin-top: 14px; }
+    .lane-label { background: var(--soft-gray); border: 1px solid var(--line); border-radius: 8px; padding: 16px; font-weight: 800; color: var(--ink); }
+    .lane-label span { display: block; margin-top: 8px; font-weight: 400; color: var(--muted); font-size: 14px; }
+    .flow { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .flow.project { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .step { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px 14px; min-height: 118px; }
+    .step strong { display: block; font-size: 17px; line-height: 1.25; margin-bottom: 8px; }
+    .step span { color: var(--muted); font-size: 14px; }
+    .num {
+      width: 28px; height: 28px; border-radius: 50%; display: inline-grid; place-items: center;
+      background: var(--ink); color: #fff; font-size: 13px; font-weight: 700; margin-bottom: 14px;
+    }
+    .skill-map { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .skill-list { margin: 12px 0 0; padding: 0; list-style: none; color: var(--muted); }
+    .skill-list li { padding: 7px 0; border-top: 1px solid #eef0ed; }
+    .quote {
+      margin-top: 24px; padding: 22px; border-left: 5px solid var(--green); background: var(--panel);
+      font-size: 22px; font-weight: 700; border-radius: 0 8px 8px 0;
+    }
+    .loop { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
+    .loop div { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; min-height: 92px; font-weight: 700; }
+    table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+    th, td { text-align: left; border-bottom: 1px solid var(--line); padding: 14px 16px; vertical-align: top; }
+    th { background: #eef1eb; font-size: 14px; }
+    td { color: var(--muted); }
+    tr:last-child td { border-bottom: 0; }
+    .timeline { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 22px; }
+    .week { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; }
+    .week strong { display: block; margin-bottom: 8px; }
+    .week p { margin: 0; color: var(--muted); font-size: 14px; }
+    @media (max-width: 1080px) {
+      .grid, .grid.two, .skill-map, .timeline { grid-template-columns: 1fr 1fr; }
+      .lane { grid-template-columns: 1fr; }
+      .flow.project { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .loop { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .deck { padding: 20px 14px 40px; }
+      .hero { min-height: auto; padding: 40px 0; }
+      .grid, .grid.two, .skill-map, .timeline, .flow, .flow.project { grid-template-columns: 1fr; }
+      .hero p { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="deck">
+    <header class="hero">
+      <div class="eyebrow">AI 创新产品团队 × 用研团队</div>
+      <h1>用研 Skill 共建方案</h1>
+      <p>共建覆盖用研全流程的 AI Skill 体系，将 VOC、竞品情报、研究方法、判断标准和案例经验沉淀为可复用能力。</p>
+      <div class="meta">
+        <span class="pill">用研全流程 Skill 体系</span>
+        <span class="pill">启动：2026 年 5 月 6 日</span>
+        <span class="pill">目标：2026 年 7 月 6 日前完成首版可推广体系</span>
+        <span class="pill">节奏：每周 2 次共创评审会</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>为什么做</h2>
+      <p class="lead">目标不是替代用研老师，而是让 AI 承接标准化、重复性、结构化工作，让专家把更多精力放在复杂判断、研究设计和业务影响上。</p>
+      <div class="grid">
+        <div class="card"><span class="tag green">AI 创新产品团队</span><h3>更快开展真实用研</h3><p>支持新产品、新场景、AI 软硬件体验评估，提升需求澄清、方案设计、研究执行和洞察整理质量。</p></div>
+        <div class="card"><span class="tag blue">用研团队</span><h3>沉淀专业能力</h3><p>将方法模板、判断标准、优秀案例和质量红线转化为可复用能力，减少重复指导和基础整理工作。</p></div>
+        <div class="card"><span class="tag gold">公司</span><h3>建设洞察资产</h3><p>沉淀用户洞察、竞品情报和研究方法资产，提升产品决策质量，推动 AI 在内部生产力场景落地。</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>用研工作流</h2>
+      <p class="lead">工作流分为长期洞察输入层和项目研究推进层。VOC 与竞品情报不是一次性步骤，而是持续为立项、方案、分析、转化和沉淀提供输入。</p>
+      <div class="lane">
+        <div class="lane-label">长期洞察输入层<span>内部用户信号 + 外部市场信号</span></div>
+        <div class="flow">
+          <div class="step"><div class="num">1</div><strong>VOC 管理</strong><span>内部用户信号雷达，识别我们产品中的问题、需求和机会</span></div>
+          <div class="step"><div class="num">2</div><strong>竞品与市场情报管理</strong><span>外部市场信号雷达，识别竞品动作、替代方案和差异化空间</span></div>
+        </div>
+      </div>
+      <div class="lane">
+        <div class="lane-label">项目研究推进层<span>把信号转化为证据、动作和知识资产</span></div>
+        <div class="flow project">
+          <div class="step"><div class="num">3</div><strong>研究需求承接与立项</strong><span>判断是否研究、研究多深</span></div>
+          <div class="step"><div class="num">4</div><strong>研究方案设计</strong><span>设计证据方案，选择方法、样本和材料</span></div>
+          <div class="step"><div class="num">5</div><strong>研究执行与资料管理</strong><span>采集证据，并完成质控、清洗和结构化</span></div>
+          <div class="step"><div class="num">6</div><strong>洞察分析与交付</strong><span>从证据到结论，形成分角色交付</span></div>
+          <div class="step"><div class="num">7</div><strong>业务转化与知识沉淀</strong><span>推动落地并形成长期资产</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skill 怎么建</h2>
+      <p class="lead">每个环节都按同一套结构建设，保证 Skill 不是提示词堆叠，而是可评审、可测试、可推广的工作能力。</p>
+      <div class="quote">业务场景 → 子环节 → Skill 能力 → 输入 → 输出 → 专业规则 → 测试案例 → 验收标准</div>
+      <div class="grid two" style="margin-top: 18px;">
+        <div class="card"><span class="tag green">基础形态</span><h3>Skill</h3><p>以 SKILL.md 沉淀工作流、判断规则、输出模板、示例输入输出、质量标准和注意事项。</p></div>
+        <div class="card"><span class="tag blue">增强形态</span><h3>Agent</h3><p>用于多步骤处理、工具联动、批量资料处理和知识库检索。Skill 沉淀方法，Agent 执行复杂任务。</p></div>
+      </div>
+      <p class="lead" style="margin-top: 22px;">本项目不只建设访谈类 Skill，而是覆盖定性研究、定量研究、实验分析、日志分析、竞品研究、AI bad case 分析和软硬件体验研究等多类方法。</p>
+    </section>
+
+    <section>
+      <h2>Skill Map</h2>
+      <p class="lead">4/5/6 不按方法堆清单，而按“设计证据方案 → 采集和管理证据 → 分析并交付结论”的逻辑展开。</p>
+      <div class="skill-map">
+        <div class="card"><span class="tag green">VOC 管理</span><ul class="skill-list"><li>用户声音标准化记录 Skill</li><li>VOC 记录规范化 Skill</li><li>用户反馈归类 Skill</li><li>高频问题与异常趋势识别 Skill</li><li>问题线索分流 Skill</li></ul></div>
+        <div class="card"><span class="tag blue">竞品与市场情报管理</span><ul class="skill-list"><li>竞品范围定义 Skill</li><li>竞品信息采集 Skill</li><li>竞品体验对比 Skill</li><li>竞品用户评价分析 Skill</li><li>差异化机会判断 Skill</li><li>竞品洞察转研究问题 Skill</li></ul></div>
+        <div class="card"><span class="tag gold">研究需求承接与立项</span><ul class="skill-list"><li>业务需求接入 Skill</li><li>用研需求澄清 Skill</li><li>历史证据检索 Skill</li><li>研究必要性判断 Skill</li><li>研究 Brief 生成 Skill</li></ul></div>
+        <div class="card"><span class="tag red">研究方案设计</span><ul class="skill-list"><li>研究问题定义 Skill</li><li>关键假设梳理 Skill</li><li>研究方法选择 Skill</li><li>样本与数据源设计 Skill</li><li>研究材料生成 Skill</li><li>研究方案评审 Skill</li></ul></div>
+        <div class="card"><span class="tag green">研究执行与资料管理</span><ul class="skill-list"><li>研究执行检查 Skill</li><li>多方法研究执行辅助 Skill</li><li>过程记录与质控 Skill</li><li>多源资料整理 Skill</li><li>资料清洗与匿名化 Skill</li><li>证据切片与结构化 Skill</li></ul></div>
+        <div class="card"><span class="tag blue">洞察分析与交付</span><ul class="skill-list"><li>分析框架选择 Skill</li><li>标签编码与统计 Skill</li><li>主题聚类与模式识别 Skill</li><li>根因分析 Skill</li><li>证据分级 Skill</li><li>分角色交付 Skill</li></ul></div>
+        <div class="card"><span class="tag gold">业务转化与知识沉淀</span><ul class="skill-list"><li>洞察转业务动作 Skill</li><li>决策记录生成 Skill</li><li>落地追踪 Skill</li><li>用研效果复盘 Skill</li><li>知识库条目生成 Skill</li><li>知识复用检索 Skill</li></ul></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>用研团队如何协作</h2>
+      <p class="lead">协作不是泛泛支持，而是围绕每个 Skill 的建设链路提供关键输入和专业把关。</p>
+      <div class="loop">
+        <div>定义标准<br><span style="font-weight:400;color:var(--muted);">流程、判断点、质量红线</span></div>
+        <div>提供样例<br><span style="font-weight:400;color:var(--muted);">模板、优秀案例、反面案例</span></div>
+        <div>参与测试<br><span style="font-weight:400;color:var(--muted);">真实或脱敏场景验证</span></div>
+        <div>评审迭代<br><span style="font-weight:400;color:var(--muted);">修改规则、字段和边界</span></div>
+        <div>确认验收<br><span style="font-weight:400;color:var(--muted);">判断是否可推广</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>验收标准</h2>
+      <p class="lead">验收同时看专业质量、业务效率和方法覆盖度，避免只验证“能生成”，但不能用于真实工作。</p>
+      <table>
+        <thead><tr><th>维度</th><th>核心问题</th><th>定量指标建议</th></tr></thead>
+        <tbody>
+          <tr><td>专业性</td><td>是否符合用研团队的方法和质量红线</td><td>用研老师评分平均 ≥ 4/5；重大专业错误为 0</td></tr>
+          <tr><td>可用性</td><td>输出是否能被业务直接使用</td><td>试点使用者认可率 ≥ 80%</td></tr>
+          <tr><td>稳定性</td><td>换不同案例后质量是否稳定</td><td>每个 Skill 至少通过 3-5 个脱敏案例测试</td></tr>
+          <tr><td>方法覆盖度</td><td>是否覆盖真实业务中的多类研究方法</td><td>核心方法类型均有对应 Skill 或明确边界说明</td></tr>
+          <tr><td>效能价值</td><td>是否减少重复劳动、提升交付效率</td><td>典型任务耗时降低 ≥ 30%；关键字段完整率 ≥ 90%</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>推进方式</h2>
+      <p class="lead">2 个月内不是瀑布式交付，而是每周都建设 Skill、测试 Skill、迭代 Skill。</p>
+      <div class="quote">每周 2 次共创评审会：确认标准 → 产出 Skill → 案例测试 → 专家评审 → 迭代更新</div>
+      <div class="timeline">
+        <div class="week"><strong>第 1-2 周</strong><p>对齐框架；启动 VOC、竞品情报、立项和研究方案设计类 Skill。</p></div>
+        <div class="week"><strong>第 3-4 周</strong><p>建设研究执行、资料管理、洞察分析类 Skill。</p></div>
+        <div class="week"><strong>第 5-6 周</strong><p>建设业务转化与知识沉淀类 Skill，从 VOC/竞品线索跑全链路测试。</p></div>
+        <div class="week"><strong>第 7-8 周</strong><p>多案例压力测试、最终验收、使用说明和推广准备。</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>本次会议希望确认</h2>
+      <div class="grid two">
+        <div class="card"><h3>流程与范围</h3><p>用研全流程环节是否符合公司真实业务流程？VOC 和竞品情报作为长期输入层是否合理？</p></div>
+        <div class="card"><h3>协作与资源</h3><p>用研团队可提供哪些模板、案例、判断标准？实习生可协作哪些材料整理和测试工作？</p></div>
+        <div class="card"><h3>验收与试点</h3><p>验收标准是否合理？第一批试点案例和业务场景如何选择？</p></div>
+        <div class="card"><h3>推进节奏</h3><p>每周 2 次共创评审会和 2 个月交付节奏是否可行？</p></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
